@@ -8,7 +8,7 @@
 <!--bio:intro-->
 Computer Science and Engineering student at UC Merced.
 
-Coursework across algorithms, computer organization and full-stack development, plus a real-time multiplayer game built on Flask-SocketIO. Interested in Cybersecurity.
+Coursework across algorithms, computer organization, networks, and full-stack development, plus a real-time multiplayer game built on Flask-SocketIO. Interested in Cybersecurity.
 
 I'm currently trying to learn effective agentic workflows with Claude Code. My current project, Super Squad Among Us, is an Among Us mod based on Town of Us: Mira, that introduces new role ideas that I've come up with or that I've seen in Sidemen Among Us.
 <!--/bio:intro-->
